@@ -4,7 +4,7 @@ collection: publications
 category: conferences
 permalink: /publication/2025-05-08-Engineering-prompts-spatial-questions
 excerpt: 'Explores prompting techniques to boost the inclusion of rare or out-of-domain data for spatial question answering.' 
-date: 20025-09-05
+date: 2025-09-05
 venue: 'Proceedings of the ACM on Web Conference 2025'
 slidesurl: # ''
 paperurl: 'https://www.vldb.org/2025/Workshops/VLDB-Workshops-2025/LLM+Graph/LLMGraph-5.pdf'
