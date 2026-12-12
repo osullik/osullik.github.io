@@ -19,19 +19,21 @@ In this paper we assess the spatial reasoning ability of 12 different LLMs with 
 We find that performance on some of these relation types, especially when complexity of the task includes more than two entities, reveals significant gaps in the spatial reasoning abilities of the LLMs tested, including when appropriate spatial context is provided through RAG. 
 Given these findings, we suggest several avenues of opportunity to improve the spatial reasoning ability of LLMs.
 
+```bibtex
 @inproceedings{schneider2026c,
-author = {Schneider, Nicole and Ramachandran, Nandini and O'Sullivan, Kent and Samet, Hanan},
-title = {Evaluating Geospatial Reasoning in Large Language Models},
-year = {2026},
-isbn = {9798400730528},
-publisher = {Association for Computing Machinery},
-address = {New York, NY, USA},
-url = {https://doi.org/10.1145/3849726.3856101},
-doi = {10.1145/3849726.3856101},
-booktitle = {Proceedings of the 9th International Workshop on AI for Geographic Knowledge Discovery},
-pages = {101–110},
-numpages = {10},
-keywords = {LLM, toponym, direction, topological, cyclic rotation},
-location = {Riverside, CA, USA},
-series = {GeoAI '26}
+    author = {Schneider, Nicole and Ramachandran, Nandini and O'Sullivan, Kent and Samet, Hanan},
+    title = {Evaluating Geospatial Reasoning in Large Language Models},
+    year = {2026},
+    isbn = {9798400730528},
+    publisher = {Association for Computing Machinery},
+    address = {New York, NY, USA},
+    url = {https://doi.org/10.1145/3849726.3856101},
+    doi = {10.1145/3849726.3856101},
+    booktitle = {Proceedings of the 9th International Workshop on AI for Geographic Knowledge Discovery},
+    pages = {101–110},
+    numpages = {10},
+    keywords = {LLM, toponym, direction, topological, cyclic rotation},
+    location = {Riverside, CA, USA},
+    series = {GeoAI '26}
 }
+```

@@ -20,16 +20,18 @@ By incorporating relevant spatial information, our method significantly outperfo
 We further show through experiments which graph storage and retrieval methods perform best, and which are brittle when applied to more challenging questions. 
 Given the vast array of possible places an LLM could be asked to reason about, our work offers a first step towards providing a rudimentary distance-oriented spatial ‘world model’ to complement the vast linguistic knowledge held in LLMs.
 
+```bibtex
 @article{schneider2026b,
-author = {Schneider, Nicole and Ramachandran, Nandini and O'Sullivan, Kent and Samet, Hanan},
-title = {Retrieval Augmented Generation for Relative Distance-based Spatial Reasoning},
-year = {2026},
-publisher = {Association for Computing Machinery},
-address = {New York, NY, USA},
-issn = {2374-0353},
-url = {https://doi.org/10.1145/3843220},
-doi = {10.1145/3843220},
-journal = {ACM Transaction on Spatial Algorithms and Systems},
-month = sep,
-keywords = {spatial reasoning, question answering, natural language generation, graph retrieval augmented generation, distance reasoning}
+    author = {Schneider, Nicole and Ramachandran, Nandini and O'Sullivan, Kent and Samet, Hanan},
+    title = {Retrieval Augmented Generation for Relative Distance-based Spatial Reasoning},
+    year = {2026},
+    publisher = {Association for Computing Machinery},
+    address = {New York, NY, USA},
+    issn = {2374-0353},
+    url = {https://doi.org/10.1145/3843220},
+    doi = {10.1145/3843220},
+    journal = {ACM Transaction on Spatial Algorithms and Systems},
+    month = sep,
+    keywords = {spatial reasoning, question answering, natural language generation, graph retrieval augmented generation, distance reasoning}
 }
+```

@@ -17,6 +17,7 @@ Conversely, traditional spatial search methods, like spatial pattern matching, a
 Presently, there are opportunities to integrate AI and spatial pattern matching to enable robust and flexible spatial search. 
 This paper surveys existing spatial pattern matching methods, including the few that apply machine learning to the problem, discussing their efficiency and limitations, and describing opportunities to further enable spatial search through AI.
 
+```bibtex
 @inproceedings{schneider2026a,
   title     = {Spatial Pattern Matching: A Survey},
   author    = {Schneider, Nicole R. and O'Sullivan, Kent and Samet, Hanan},
@@ -31,3 +32,4 @@ This paper surveys existing spatial pattern matching methods, including the few 
   doi       = {10.24963/ijcai.2026/889},
   url       = {https://doi.org/10.24963/ijcai.2026/889},
 }
+```
