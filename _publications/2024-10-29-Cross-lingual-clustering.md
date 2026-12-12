@@ -17,10 +17,12 @@ In this paper, we use cross-lingual clustering in the news domain as a case stud
 We compare the clustering several LLMs produce in a zero-shot setting to a more traditional online clustering method that uses TF-IDF to cluster documents based on their content and time of publication. 
 We find that LLMs tend to cluster the articles based on the text, in particular based on the language of the text more than the content, and ignore the time and location of publication, indicating further work is needed before LLMs can reliably be used in clustering news articles across multiple languages.
 
-    @inproceedings{schneider2024a,
+```bibtex
+@inproceedings{schneider2024a,
     title={Cross-Lingual Clustering Using Large Language Models},
     author={Schneider, Nicole R and Das, Avik and O'Sullivan, Kent and Samet, Hanan},
     booktitle={Proceedings of the 7th ACM SIGSPATIAL International Workshop on AI for Geographic Knowledge Discovery},
     pages={1--10},
     year={2024}
-    }
+}
+```

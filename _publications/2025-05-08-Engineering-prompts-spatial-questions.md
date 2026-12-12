@@ -16,6 +16,7 @@ However, success at these tasks requires the LLM to have been exposed to the rel
 Our prompting technique handles this issue using Retrieval Augmented Generation, encoding a spatial graph of common places and a mapping to their Indigenous alternatives. 
 Our method improves LLM performance on spatial tasks involving lesser-known place names, thus advancing AI fairness.
 
+```bibtex
 @inproceedings{schneider2025,
   title={Engineering Prompts for Spatial Questions},
   author={Schneider, Nicole R and Ramachandran, Nandini and O'Sullivan, Kent and Samet, Hanan},
@@ -23,3 +24,4 @@ Our method improves LLM performance on spatial tasks involving lesser-known plac
   pages={1633--1634},
   year={2025}
 }
+```

@@ -17,10 +17,12 @@ Recent work suggests that LLMs contain geospatial knowledge in the form of under
 In this paper, we show that LLMs lack the ability to adapt the meaning of the words “near” and “far” to the appropriate scale when provided contextual reference points. 
 By uncovering biases in how LLMs answer distance-related spatial questions, we set the groundwork for developing new techniques that may enable LLMs to perform accurate spatial reasoning.
 
-    @inproceedings{osullivan2024a,
+```bibtex
+ @inproceedings{osullivan2024a,
     title={Metric Reasoning in Large Language Models},
     author={O'Sullivan, Kent and Schneider, Nicole R and Samet, Hanan},
     booktitle={Proceedings of the 32nd ACM International Conference on Advances in Geographic Information Systems},
     pages={501--504},
     year={2024}
-    }
+}
+```

@@ -16,6 +16,7 @@ However, this approach does not always capture every user intention. For example
 However, pattern-based search usually requires a pictorial query pattern as input, constructed by a user dragging and dropping objects on a canvas in a specialized interface. 
 To bridge the gap between pattern-based spatial search and traditional search engines that require text input, we devise a Natural Language to Pictorial Query (NL2PQ) module that converts natural language queries into pictorial queries that can be refined then resolved using spatial pattern matching algorithms, thus enabling pattern based spatial search via natural language input.
 
+```bibtex
 @inproceedings{schneider2025c,
   title={Search by Spatial Query: Text to Pictorial Queries},
   author={Schneider, Nicole R and Das, Avik and O'Sullivan, Kent and Samet, Hanan},
@@ -23,3 +24,4 @@ To bridge the gap between pattern-based spatial search and traditional search en
   pages={804--807},
   year={2025}
 }
+```

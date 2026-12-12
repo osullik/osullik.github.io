@@ -22,9 +22,11 @@ The Agilitology approach is then used to construct the Cyber Effects Simulation 
 The Cyber Effects Simulation Ontology and its two component sub-ontologies: the Cyber Simulation Terrain and the Threat Simulation Ontology are able to effectively, transparently and comprehensively represent cyber effects on military systems in a simulation context. 
 These novel ontologies are applied to a test usecase drawn from a hypothetical military combat scenario to demonstrate the functionality and utility of the Cyber Effects Simulation Ontology before defining future research directions and applications of this work.
 
-    @mastersthesis{osullivan2015,
+```bibtex
+@mastersthesis{osullivan2015,
     title={Development of a Cyber Effects Ontology for Use in Military Simulation},
     author={O'Sullivan, Kent Daniel},
     year={2015},
     school={University of New South Wales}
-    }
+}
+```

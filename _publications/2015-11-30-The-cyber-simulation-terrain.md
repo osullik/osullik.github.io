@@ -20,9 +20,11 @@ This representation encompasses computers, network connectivity, users, software
 The utility of this work is highlighted against a functional use-case depicting a realistic operational network and mission. 
 Finally, a future research direction is defined.  
 
-    @article{osullivan2015a,
+```bibtex
+@article{osullivan2015a,
     title={The cyber simulation terrain: Towards an open source cyber effects simulation ontology},
     author={O'Sullivan, Kent and Turnbull, Benjamin},
     year={2015},
     publisher={Security Research Institute, Edith Cowan University}
-    }
+ }
+ ```

@@ -19,9 +19,11 @@ The development of the knowledgebase employs semi-automated ontology learning to
 The development and evaluation usecase is derived from the Social Internet of Things project dataset, and its application reveals the significant potential of PIANO, and importantly the development methodology that is driving its development to finally bridging the gap between IoT and Personal Privacy. 
 The conditions are set for future work in this area, linking the abstract PIANO structure to granular IoT and Personal ontologies, demonstrating its utility outside of a pure proof-of-concept simulation
 
-    @mastersthesis{osullivan2022,
+```bibtex
+ @mastersthesis{osullivan2022,
     title={Development of a Privacy Impact Assessment Ontology for the Internet of Things},
     author={O'Sullivan, Kent},
     year={2022},
     school={University of Southern Queensland}
-    }
+ }
+ ```

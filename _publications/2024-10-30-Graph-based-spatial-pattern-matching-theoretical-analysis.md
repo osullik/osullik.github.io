@@ -17,10 +17,12 @@ This paper presents a theoretical comparison of spatial pattern matching approac
 spatial relation they support. 
 We further highlight the common techniques used to gain performance improvements and provide suggestions towards developing approximate solutions to this form of spatial search.
 
-    @inproceedings{schneider2024c,
+```bibtex
+@inproceedings{schneider2024c,
     title={Graph-based Spatial Pattern Matching: A Theoretical Comparison},
     author={Schneider, Nicole R and O'Sullivan, Kent and Samet, Hanan},
     booktitle={Proceedings of the 32nd ACM International Conference on Advances in Geographic Information Systems},
     pages={505--508},
     year={2024}
-    }
+}
+```

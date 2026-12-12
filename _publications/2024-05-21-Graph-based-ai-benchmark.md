@@ -22,9 +22,11 @@ We formalize a methodology for developing problem-centric GraphAI benchmarks and
 Finally, this work provides a completed benchmark for the Population Segmentation Intelligence and Security problem developed using the GraphAI benchmark problem development methodology. 
 It provides experimental results that validate the utility of the GraphAI benchmark framework for evaluating if, how, and when GraphAI acceleration should be applied to the population segmentation problem.
 
-    @mastersthesis{osullivan2024,
+```bibtex
+@mastersthesis{osullivan2024,
     title={A Framework for Benchmarking Graph-Based Artificial Intelligence},
     author={O'Sullivan, Kent Daniel},
     year={2024},
     school={University of Maryland, College Park}
-    }
+}
+```

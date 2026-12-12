@@ -16,11 +16,13 @@ This work provides the data model specification for a simulation to answer this 
 We introduce mechanisms to federate these domains, and then provide an exemplar use-case to contextualize one type of scenario the model must be capable of representing within a simulation environment. 
 The model demonstrates the granularity necessary for the modeling and simulation of a SoS effect of a cyber attack on an organization or military unit.
 
-    @inproceedings{ormrod2015,
+```bibtex
+@inproceedings{ormrod2015,
     title={System of systems cyber effects simulation ontology},
     author={Ormrod, David and Turnbull, Benjamin and O'Sullivan, Kent},
     booktitle={2015 Winter Simulation Conference (WSC)},
     pages={2475--2486},
     year={2015},
     organization={IEEE}
-    }
+}
+```

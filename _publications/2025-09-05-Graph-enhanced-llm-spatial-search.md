@@ -17,6 +17,7 @@ Spatial reasoning is a key component required to answer questions in a variety o
 To advance the development of LLMs and facilitate an impact in these domains, new research techniques must be developed to enable LLMs to reason over spatial data, which is commonly stored in the form of a graph. 
 In this paper we outline the challenges associated with spatial reasoning through LLMs and envision a future in which search engines integrate with LLMs to answer complex spatial questions through graph-enhanced reasoning.
 
+```bibtex
 @article{schneider2025a,
   title={Graph-Enhanced Large Language Models for Spatial Search},
   author={Schneider, Nicole R and O’Sullivan, Kent and Samet, Hanan},
@@ -25,3 +26,4 @@ In this paper we outline the challenges associated with spatial reasoning throug
   pages={8097},
   year={2025}
 }
+```
